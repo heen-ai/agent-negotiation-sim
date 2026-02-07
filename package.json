@@ -1,0 +1,17 @@
+{
+  "name": "agent-negotiation-sim",
+  "version": "1.0.0",
+  "description": "AI Agent Negotiation Simulation - Two agents negotiating bounty terms",
+  "main": "src/simulation.js",
+  "scripts": {
+    "demo": "node src/simulation.js",
+    "test": "echo \"Run: node src/simulation.js\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/heen-ai/agent-negotiation-sim.git"
+  },
+  "keywords": ["ai", "agents", "negotiation", "simulation"],
+  "author": "heen-ai",
+  "license": "MIT"
+}
